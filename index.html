@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaGPT - Ground Water Extraction Query Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AquaGPT</h1>
+            <p>AI Chatbot for Ground Water Extraction Query Management</p>
+            <div class="status" id="systemStatus">Checking system status...</div>
+        </header>
+
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! I'm AquaGPT, your assistant for ground water extraction queries. 
+                        How can I help you today?
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea id="userInput" placeholder="Ask about ground water data..."></textarea>
+                <button id="sendButton">Send</button>
+            </div>
+        </div>
+
+        <div class="sources-panel" id="sourcesPanel">
+            <h3>Information Sources</h3>
+            <div id="sourcesList">No sources referenced yet</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

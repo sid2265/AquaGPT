@@ -1,0 +1,13 @@
+aquagpt/
+├── backend/
+│   ├── app.py
+│   ├── document_processor.py
+│   ├── embeddings.py
+│   ├── rag_pipeline.py
+│   ├── requirements.txt
+│   └── data/ (for Excel files)
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+└── README.md

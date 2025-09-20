@@ -1,0 +1,10 @@
+flask==2.3.3
+flask-cors==4.0.0
+langchain==0.0.346
+langchain-community==0.0.19
+chromadb==0.4.15
+openpyxl==3.1.2
+pandas==2.0.3
+sentence-transformers==2.2.2
+ollama==0.1.4
+python-dotenv==1.0.0
